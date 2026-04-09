@@ -4,6 +4,7 @@
   "description": "Proyecto base para Tu Basurita",
   "scripts": {
     "start": "parcel index.html",
+    "build": "parcel build index.html",
     "test": "node ./script/tddScript.js"
   },
   "keywords": [],

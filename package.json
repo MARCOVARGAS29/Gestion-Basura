@@ -1,0 +1,16 @@
+{
+  "name": "tu-basurita",
+  "version": "1.0.0",
+  "description": "Proyecto base para Tu Basurita",
+  "scripts": {
+    "start": "parcel index.html",
+    "test": "node ./script/tddScript.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  },
+  "type": "module"
+}
